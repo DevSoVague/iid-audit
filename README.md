@@ -6,6 +6,39 @@ tested against chance, given a minimum clinically meaningful size, ranked by sev
 baseline model. The audit then answers three customers: a regulated developer, a hospital AI committee, and a federated
 data network that can't move data.
 
+## Why this project, and what it assesses
+
+**The problem.** Medical AI models are usually validated as if every case were independent and identically distributed (IID):
+each scan stands alone, and all scans come from the same population. In multi-site imaging data that is often false, and when
+it is, reported accuracy can overstate how well a model will work at a new hospital. "We shuffled the data" does not fix it:
+shuffling neither separates scans of the same person nor removes differences between hospitals.
+
+**Why this project.** Model developers, hospital AI committees and research networks all end up asking the same questions: can
+this data be combined, and can this evaluation be trusted? This project builds an audit that answers them for a concrete case,
+seven simulated hospitals of abdominal CT used to detect abdominal aortic aneurysm (AAA), each hiding different problems. It
+also checks the audit itself: how often it raises a false alarm and how small a problem it can miss.
+
+**What it aims to assess**, for each hospital:
+1. Where the IID assumption breaks, and in which of six ways (below).
+2. Whether the difference is real or what chance would produce, and whether it is large enough to matter clinically.
+3. Whether it changes what the AI model does at that hospital.
+4. How urgent it is, and what to do about it.
+
+**The six IID problems**
+
+| Problem | What goes wrong | Why it matters |
+| --- | --- | --- |
+| **Clustering and duplication** | The same person is counted more than once, or appears at two hospitals, sometimes under a new ID | Repeat scans carry the same label and move together, so the evidence is overstated and training and test can share a patient |
+| **Label prior** | The disease is more or less common, or aortas are larger or smaller | Predictive values (PPV, NPV) do not transfer to a hospital with a different case mix |
+| **Population** | Different ages, sex mix or body size | Performance can differ by subgroup, and the model may not have seen this population |
+| **Acquisition and scanner** | Different scanners, contrast phase, slice thickness or settings | A model trained on one protocol can fail on another |
+| **Labeling convention** | A hospital measures or defines the disease differently, for example a lower AAA size cut-off | The model is scored against labels that follow another rule |
+| **Shortcut** | The label lines up with something that is not anatomy, such as the scanner or "AAA surveillance" in the exam name | A model can learn the shortcut instead of the disease |
+
+**Who it is for.** A regulated developer characterising test and validation cohorts, a hospital AI committee deciding whether a
+model will work on its own patients, and a data network that cannot move its data (a federated version computes the same audit
+from summaries). Tests, results and limits are in [`REPORT.md`](REPORT.md).
+
 ## Results at a glance
 
 | | |
