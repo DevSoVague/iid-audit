@@ -1,4 +1,4 @@
-# IID audit of seven simulated hospitals of abdominal CT
+# IID audit of seven simulated hospitals 
 
 An audit of whether seven virtual hospitals of abdominal CT (AAA detection) break the IID assumption, and which way:
 clustering and duplication, label prior, population, acquisition, labeling convention, and shortcuts. Each finding is
