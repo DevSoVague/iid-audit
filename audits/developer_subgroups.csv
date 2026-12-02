@@ -1,0 +1,48 @@
+cohort,subgroup,value,scans,people,people with AAA,sensitivity,sensitivity 95%,specificity,MAE (mm),evidence
+training,sex,F,168,151,5,0.8,0.28–0.99,1.0,0.7342868470740478,limited
+training,sex,M,252,227,41,0.7555555555555555,0.57–0.86,0.9951456310679612,0.8984599570505819,adequate
+training,age_band,20-29,11,11,0,,,1.0,0.37799108553253385,insufficient
+training,age_band,30-39,24,22,0,,,1.0,0.3774348333937625,insufficient
+training,age_band,40-49,34,28,0,,,1.0,0.5411058038303712,insufficient
+training,age_band,50-59,75,63,3,0.6666666666666666,0.09–0.99,1.0,0.6777189821663353,insufficient
+training,age_band,60-69,112,102,10,0.7,0.35–0.93,0.9900990099009901,0.8124551095751861,limited
+training,age_band,70-79,110,104,21,0.782608695652174,0.53–0.92,1.0,1.064663776355392,adequate
+training,age_band,80-89,47,41,11,0.7692307692307693,0.39–0.94,1.0,1.228640794614828,limited
+training,age_band,90-99,7,7,1,1.0,0.03–1.00,1.0,0.5047066264956435,insufficient
+training,aaa_size_class,30-54mm,38,34,34,0.6842105263157895,0.46–0.80,,2.039564820321228,adequate
+training,aaa_size_class,>=55mm,12,12,12,1.0,0.74–1.00,,4.545567301686686,limited
+training,aaa_size_class,none,370,332,0,,,0.9972527472527473,0.585582237638239,adequate
+training,scanner_vendor,(missing),9,7,1,0.0,0.00–0.97,1.0,0.46007064975026385,insufficient
+training,scanner_vendor,ge,16,14,1,0.0,0.00–0.97,1.0,0.6044527215130802,insufficient
+training,scanner_vendor,philips,40,30,3,0.8,0.09–0.99,1.0,0.673469487196161,insufficient
+training,scanner_vendor,siemens,355,327,41,0.7906976744186046,0.62–0.89,0.9967320261437909,0.8723540011832601,adequate
+training,contrast_phase,arterial,101,91,25,0.92,0.74–0.99,1.0,1.3030065743990804,adequate
+training,contrast_phase,non-contrast,50,42,1,0.0,0.00–0.97,1.0,0.9886757042909644,insufficient
+training,contrast_phase,venous,269,245,20,0.625,0.32–0.77,0.9959016393442623,0.6356920077082008,adequate
+training,slice_thickness_class,standard,116,92,10,0.5,0.12–0.74,1.0,0.8171068732747229,limited
+training,slice_thickness_class,thick,120,118,10,0.8,0.44–0.97,0.9908256880733946,0.6272533496982521,limited
+training,slice_thickness_class,thin,184,168,26,0.8571428571428571,0.65–0.96,1.0,0.9792636263661001,adequate
+external validation,sex,F,73,73,2,1.0,0.16–1.00,1.0,0.5986836521237281,insufficient
+external validation,sex,M,87,87,12,1.0,0.74–1.00,1.0,0.6685091198019425,limited
+external validation,age_band,10-19,1,1,0,,,1.0,0.6150154098449114,insufficient
+external validation,age_band,20-29,2,2,0,,,1.0,0.7126689855862294,insufficient
+external validation,age_band,30-39,5,5,0,,,1.0,0.6525145951465529,insufficient
+external validation,age_band,40-49,25,25,0,,,1.0,0.40274867049059515,insufficient
+external validation,age_band,50-59,34,34,1,1.0,0.03–1.00,1.0,0.4874674733160545,insufficient
+external validation,age_band,60-69,38,38,2,1.0,0.16–1.00,1.0,0.6967972696326517,insufficient
+external validation,age_band,70-79,34,34,9,1.0,0.66–1.00,1.0,1.0561345296255988,limited
+external validation,age_band,80-89,17,17,2,1.0,0.16–1.00,1.0,0.2881589790432886,insufficient
+external validation,age_band,90-99,4,4,0,,,1.0,0.580641311478205,insufficient
+external validation,aaa_size_class,30-54mm,12,12,12,1.0,0.74–1.00,,1.376873511138658,limited
+external validation,aaa_size_class,>=55mm,2,2,2,1.0,0.16–1.00,,2.646067385596435,insufficient
+external validation,aaa_size_class,none,146,146,0,,,1.0,0.5479372377297976,adequate
+external validation,scanner_vendor,(missing),3,3,0,,,1.0,0.6085812909277012,insufficient
+external validation,scanner_vendor,ge,8,8,0,,,1.0,0.2913387280171713,insufficient
+external validation,scanner_vendor,philips,16,16,3,1.0,0.29–1.00,1.0,0.9401450055520615,insufficient
+external validation,scanner_vendor,siemens,133,133,11,1.0,0.72–1.00,1.0,0.6217177468933635,limited
+external validation,contrast_phase,arterial,16,16,4,1.0,0.40–1.00,1.0,0.9185773145080337,insufficient
+external validation,contrast_phase,non-contrast,47,47,2,1.0,0.16–1.00,1.0,0.5719865732318223,insufficient
+external validation,contrast_phase,venous,97,97,8,1.0,0.63–1.00,1.0,0.6212051234524233,limited
+external validation,slice_thickness_class,standard,51,51,6,1.0,0.54–1.00,1.0,0.7850846146808146,limited
+external validation,slice_thickness_class,thick,20,20,0,,,1.0,0.4401074062844046,insufficient
+external validation,slice_thickness_class,thin,89,89,8,1.0,0.63–1.00,1.0,0.5957278738780432,limited

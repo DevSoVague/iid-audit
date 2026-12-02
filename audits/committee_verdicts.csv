@@ -1,0 +1,8 @@
+,verdict,reasons
+hospital_a,GO,—
+hospital_b,CAUTION,the model gives no diameter for 5% of our scans
+hospital_c,CAUTION,"acquisition differs from training: contrast phase mix (TV) (venous 100%, arterial 0%, non-contrast 0%) · acquisition differs from training: slice-thickness class mix (TV) (thick 100%, standard 0%, thin 0%) · acquisition differs from training: embedding shift (Fréchet ÷ chance) (15.2 (chance ≈ 5.6))"
+hospital_d,CAUTION,"6% of our scans have diameters outside the training range · acquisition differs from training: contrast phase mix (TV) (arterial 70%, venous 22%, non-contrast 8%) · acquisition differs from training: tube voltage (kVp) mix (TV) (100 49%, 120 32%, 110 5%) · acquisition differs from training: embedding shift (Fréchet ÷ chance) (16.0 (chance ≈ 5.6))"
+hospital_e,NO-GO,"local sensitivity 0% vs 91% at the training hospitals: 5 of our 7 AAA labels are aortas under 30 mm, which the model calls normal by design; on our 2 aortas ≥ 30 mm it found 0 (too few to judge) · our AAA labels disagree with the 30 mm definition in 5 scans (6%) · acquisition differs from training: contrast phase mix (TV) (venous 81%, arterial 19%, non-contrast 0%)"
+hospital_f,GO,—
+hospital_g,GO,—

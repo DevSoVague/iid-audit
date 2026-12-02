@@ -1,0 +1,157 @@
+{
+ "run_at": "2026-12-02T09:42:30",
+ "python": "3.12.16",
+ "platform": "macOS-15.7.9-arm64-arm-64bit",
+ "packages": {
+  "numpy": "2.5.4",
+  "pandas": "3.1.1",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "matplotlib": "3.11.2"
+ },
+ "settings": {
+  "N_PERM": 300,
+  "N_PERM_MAX": 5000,
+  "N_PERM_MODEL": 100,
+  "N_PERM_MODEL_MAX": 500,
+  "SEED": 0,
+  "FDR_STRONG": 0.05,
+  "FDR_WEAK": 0.1,
+  "EMB_DIM": 64,
+  "N_PERM_CONTROL": 300,
+  "NEG_REPS": 3,
+  "NEG_REPS_MODEL": 1,
+  "POS_REPS": 10,
+  "POWER": 0.8,
+  "CONTROL_SITE": "hospital_f",
+  "DEV_SPLIT": {
+   "training": [
+    "hospital_a",
+    "hospital_b",
+    "hospital_c",
+    "hospital_d",
+    "hospital_e"
+   ],
+   "external validation": [
+    "hospital_f",
+    "hospital_g"
+   ]
+  },
+  "COMMITTEE_SITE": "hospital_e"
+ },
+ "data_root": "data/hospitals",
+ "data_files": {
+  "hospital_a/embeddings.parquet": {
+   "bytes": 1551333,
+   "sha256": "0d19e783eddaa59fe3f97d48592090fb26d3287bea825a3b8aff6e8842ea9484"
+  },
+  "hospital_a/features.parquet": {
+   "bytes": 15666,
+   "sha256": "aca52de8b3a7fb610d67e04e28600c98782cefde010869a3c446c4239831df67"
+  },
+  "hospital_a/labels.parquet": {
+   "bytes": 4029,
+   "sha256": "b5314a2739b27533681c1359bb1f0e71a422459ee09ed363ba6cdedf521f4834"
+  },
+  "hospital_a/predictions.parquet": {
+   "bytes": 4935,
+   "sha256": "7bd556a1dd1bc3c7eca40f3e638c5eeb548c44486f9e7914f9dfca328284d20e"
+  },
+  "hospital_b/embeddings.parquet": {
+   "bytes": 1343659,
+   "sha256": "748366bc2ed2463ba7c90f9e4c39e45f7964dc9f5b6023b3187758264ffb07e2"
+  },
+  "hospital_b/features.parquet": {
+   "bytes": 13353,
+   "sha256": "729e50ca81b2edcb9ed1d1dd9988de74ea8a4ee1672b53c07330353d0fe5c34e"
+  },
+  "hospital_b/labels.parquet": {
+   "bytes": 3515,
+   "sha256": "8b98d78ff35e97798d7150959418ca9f098c2b9407c508dba8c42a7169c3b501"
+  },
+  "hospital_b/predictions.parquet": {
+   "bytes": 4274,
+   "sha256": "d4a352b29c0e031ca1c154e32333e792e92947ae640c1b21aac17219dfd9e5cc"
+  },
+  "hospital_c/embeddings.parquet": {
+   "bytes": 1343651,
+   "sha256": "013e8f6b24dd95b066b9a7f8a525e6d83b900ca5c89f7bd3363968eb8a190138"
+  },
+  "hospital_c/features.parquet": {
+   "bytes": 12881,
+   "sha256": "6d20cafc58d814d805dfcd79cffee5517874d55da3bcac460b1cf315972555d0"
+  },
+  "hospital_c/labels.parquet": {
+   "bytes": 3499,
+   "sha256": "f1b1d066e9712afa9a6c73a29db11a76a602528ac11b57a53b5c518b08ddc912"
+  },
+  "hospital_c/predictions.parquet": {
+   "bytes": 4222,
+   "sha256": "2bf2d351d7eeee407d5358e74e8bef746905b73947d5b5324ab7ee330bf1bc79"
+  },
+  "hospital_d/embeddings.parquet": {
+   "bytes": 1343656,
+   "sha256": "575126072002f0ef6f84a3ff6f8be509dbe910530029c8cebfc0d4d8206ccf42"
+  },
+  "hospital_d/features.parquet": {
+   "bytes": 13688,
+   "sha256": "444c9201dbc1aa40724d2e38e9bc3febcb5d81f92476d19d3a53c75e0b43d191"
+  },
+  "hospital_d/labels.parquet": {
+   "bytes": 3473,
+   "sha256": "87546d14bb667b537658feac600e1554497e5d71a43e54dfb1e59c8e7c682c90"
+  },
+  "hospital_d/predictions.parquet": {
+   "bytes": 4227,
+   "sha256": "7cce55af10498b41aa666106d910c4121dd46c0a7abd309bc69c01c47351df59"
+  },
+  "hospital_e/embeddings.parquet": {
+   "bytes": 1343644,
+   "sha256": "7fa1eedc8931e595292045acad2c00311d2d95d858b2d3a8f4ed4bee12f96e5c"
+  },
+  "hospital_e/features.parquet": {
+   "bytes": 13546,
+   "sha256": "bc53faec99409724606344782d7584a53e85b9c7de7c1cee6715b33c94aa3e4a"
+  },
+  "hospital_e/labels.parquet": {
+   "bytes": 3238,
+   "sha256": "d38dc3155f6019815c86a2253f2689a0cc18fd11dbc63301428e351402e2045d"
+  },
+  "hospital_e/predictions.parquet": {
+   "bytes": 4180,
+   "sha256": "f60bf0161f99c3756058dc4856ad1bd726f0261a7a9e6c6696fae5ec2edf6559"
+  },
+  "hospital_f/embeddings.parquet": {
+   "bytes": 1343654,
+   "sha256": "167ebf99006db7e28402e6e8fb7b7a11c20866f76d24ee8fe5dfb38549e1d90c"
+  },
+  "hospital_f/features.parquet": {
+   "bytes": 13616,
+   "sha256": "ead80159182a4962b21d85fd6423db5a36aa0992985efadc6033cbf172c01b03"
+  },
+  "hospital_f/labels.parquet": {
+   "bytes": 3445,
+   "sha256": "b4b159f9f6a9a0df6b527215de6b00414588592eb09c9a45262d316c7d56fd0f"
+  },
+  "hospital_f/predictions.parquet": {
+   "bytes": 4205,
+   "sha256": "ebb8f3bf8d20b082d56f201d3d07bfdcbe20cac45c17483c5dacc3947ae16321"
+  },
+  "hospital_g/embeddings.parquet": {
+   "bytes": 1343646,
+   "sha256": "79d5bb03832068732c34be02c34027bb6b9d83f5debd3313106adfccfd98ab29"
+  },
+  "hospital_g/features.parquet": {
+   "bytes": 13751,
+   "sha256": "d949fc5f3187e22eb60c8fbcb2f0b36403b42e34ca5d86ad2705c2ae586899e5"
+  },
+  "hospital_g/labels.parquet": {
+   "bytes": 3507,
+   "sha256": "6d88a70afc70e8845f0ac062ff077f4a05d89f15c112e813d392049c80fcd5d9"
+  },
+  "hospital_g/predictions.parquet": {
+   "bytes": 4200,
+   "sha256": "fb3059d97cc67374551816ef43bbaea02a52c1c079d7edef5c68568083479146"
+  }
+ }
+}

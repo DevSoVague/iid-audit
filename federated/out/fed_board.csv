@@ -1,0 +1,8 @@
+site,clustering,label prior,population,acquisition,labeling,shortcut
+hospital_a,,,,,,strong
+hospital_b,strong,,,,,
+hospital_c,,,,strong,,
+hospital_d,,strong,strong,strong,,strong
+hospital_e,strong,,,strong,strong,
+hospital_f,,,,,,
+hospital_g,strong,,,,,strong

@@ -1,0 +1,16 @@
+# data and the audit harness stay local (download steps are in README.md)
+data/
+harness
+*.nii.gz
+*.parquet
+
+# local-only material and unused helpers
+archive/
+single/out/
+_scripts/fetch_images.py
+_scripts/run_headless.py
+
+# caches and OS files
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

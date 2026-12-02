@@ -1,0 +1,8 @@
+site,strong tests,clustering,label prior,population,acquisition,labeling,shortcut
+hospital_a,1,,,,,,strong
+hospital_b,4,strong,,,,,
+hospital_c,4,,,,strong,,
+hospital_d,10,,strong,strong,strong,,strong
+hospital_e,3,strong,weak,,strong,strong,
+hospital_f,0,,,,,,
+hospital_g,3,strong,,,,,strong
